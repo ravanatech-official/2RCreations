@@ -1,0 +1,7 @@
+# 2R Creations is maintained by Ravana Tech. Solo maintainer: CODEOWNERS is
+# for visibility/auto-request only; the main ruleset requires 0 approvals
+# and does not require code-owner review (self-approval is not possible).
+* @ravanatech-official
+/.github/ @ravanatech-official
+/firebase.json @ravanatech-official
+/firestore.rules @ravanatech-official
